@@ -1,16 +1,16 @@
-## Hi there 👋
 
-<!--
-**sohambait03/sohambait03** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# SOHAM BAIT
+### Aeronautical Engineering Student | Aerospace & UAV Development
 
-Here are some ideas to get you started:
+I am a final-year B.Tech Aeronautical Engineering student passionate about aircraft design, UAV development, aerodynamics, propulsion, and aircraft systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy applying engineering fundamentals to practical problems through CAD modelling, simulation, programming, and engineering design.
+
+**Areas of Interest**
+- UAV Design and Development
+- Aerodynamics and CFD
+- Aircraft Systems and Propulsion
+- Flight Mechanics and Performance
+- Engineering Simulation and Optimization
+
+**Currently Exploring:** Aircraft Design | UAV Optimization | Python for Aerospace Engineering

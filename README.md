@@ -14,3 +14,32 @@ I enjoy applying engineering fundamentals to practical problems through CAD mode
 - Engineering Simulation and Optimization
 
 **Currently Exploring:** Aircraft Design | UAV Optimization | Python for Aerospace Engineering
+
+---
+
+## 02 / TECHNICAL SKILLS
+
+### Aerospace Engineering
+- Aerodynamics and Aircraft Performance
+- Flight Mechanics
+- Aircraft Systems and Propulsion
+- Air Traffic Control (ATC) and Aeronavigation
+
+### CAD & Engineering Design
+- SolidWorks
+- UAV Conceptual Design
+- 3D Modelling
+
+### Simulation & Analysis
+- ANSYS Fluent
+- XFLR5
+- CFD Fundamentals
+
+### Programming
+- Python
+- C
+- C++
+
+### UAV & Development Tools
+- Mission Planner
+- Git and GitHub
